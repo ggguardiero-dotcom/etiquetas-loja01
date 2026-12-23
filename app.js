@@ -337,13 +337,14 @@ $('csv').addEventListener('change', async e => {
     let t = await f.text(); if (t.includes('\ufffd')) t = new TextDecoder('windows-1252').decode(await f.arrayBuffer());
     const L = lerCsv(t, ';'), c = L.shift().map(x => x.trim()), i = n => c.indexOf(n), [ib, ip, iu, iv, iq] = ['codigo_barras', 'produto', 'unidade', 'preco_loja_01', 'vendido_90d_loja_01'].map(i);
     if (ib < 0 || ip < 0 || iv < 0) throw 'O arquivo precisa ter as colunas codigo_barras, produto e preco_loja_01, separadas por ponto e vírgula.';
-    const nu = x => parseFloat((x || '').replace(/\./g, '').replace(',', '.')), data = (f.name.match(/20\d{6}/) || [''])[0].replace(/(....)(..)(..)/, '$1-$2-$3') || doDia(Date.now()), out = []; let mud = 0, nov = 0, et = 0;
+    const nu = x => parseFloat((x || '').replace(/\./g, '').replace(',', '.')), data = (f.name.match(/20\d{6}/) || [''])[0].replace(/(....)(..)(..)/, '$1-$2-$3') || doDia(Date.now()), out = [], vd = new Map(); let mud = 0, nov = 0, et = 0;
     if (data < dataPreco) throw `Este arquivo é de ${dia(data)}, mais antigo que os preços em uso (${dia(dataPreco)}).`;
     for (const l of L) {
       const b = (l[ib] || '').replace(/[^\d]/g, ''), p = nu(l[iv]); if (!b || !(p > .02) || p > 1e5) continue;
       const a = produtos.get(ch(b)); let alt = a?.alt || ''; if (!a) nov++; else if (!igual(a.p, p)) { mud++; alt = data; const r = reg(a.k); if (r && r.e != null && !igual(r.e, p) && !precisa(a, r)) et++; }
-      out.push([b, l[ip].replace(/;/g, ','), iu < 0 ? 'UN' : l[iu] === 'KG' ? 'KG' : 'UN', p.toFixed(2), alt, a?.et || '', iq < 0 ? (a?.v ? '1' : '0') : nu(l[iq]) > 0 ? '1' : '0']);
+      out.push([b, l[ip].replace(/;/g, ','), iu < 0 ? 'UN' : l[iu] === 'KG' ? 'KG' : 'UN', p.toFixed(2), alt, a?.et || '', iq < 0 ? (a?.v ? '1' : '0') : nu(l[iq]) > 0 ? '1' : '0']); vd.set(out[out.length - 1], iq < 0 ? 0 : nu(l[iq]) || 0);
     }
+    out.sort((x, y) => vd.get(y) - vd.get(x)); // os mais vendidos na Loja 01 primeiro, mesmo se o arquivo vier na ordem das duas lojas
     if (out.length < 100) throw 'Achei poucos produtos com preço nesse arquivo. Confira se é o CSV certo.';
     m.replaceChildren(h('div', { class: 'nota pilha' }, h('p', {}, h('b', {}, `${mil(out.length)} produtos, preços de ${dia(data)}. `), `${mil(mud)} ${mud === 1 ? 'preço mudou' : 'preços mudaram'} e ${mil(nov)} ${nov === 1 ? 'produto é novo' : 'produtos são novos'}. ${mil(et)} ${et === 1 ? 'etiqueta já conferida vai' : 'etiquetas já conferidas vão'} para a lista de impressão.`),
       h('div', { class: 'fx' }, h('button', { class: 'b m', onclick: ev => aplicar(out, data, m, ev.target) }, 'Usar estes preços'), h('button', { class: 'b s m', onclick: () => m.replaceChildren() }, 'Cancelar'))));

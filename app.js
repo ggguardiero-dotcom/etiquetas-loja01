@@ -45,21 +45,104 @@ function precisa(o, r = reg(o.k)) {
 }
 const paraImprimir = () => { const a = []; for (const o of ordem) { const r = reg(o.k), m = r && precisa(o, r); if (m) a.push({ o, r, m }); } return a.sort((a, b) => a.r.t - b.r.t); };
 
+// t é a hora mostrada na tela; a, a hora da última alteração, decide qual marcação vale. Quem viu a anterior sempre ganha dela.
+const alt = r => r ? r.a || r.t || 0 : 0, agora = k => Math.max(Date.now(), alt(fila.get(k)) + 1, alt(nuvem.get(k)) + 1);
 function gravar(pares, msg) {
   const antes = pares.map(([k]) => [k, reg(k)]);
-  for (const [k, r] of pares) fila.set(k, { e: null, m: '', q: 1, o: '', p: $('quem').value.trim(), t: Date.now(), ...r });
+  for (const [k, r] of pares) fila.set(k, { e: null, m: '', q: 1, o: '', p: $('quem').value.trim(), t: Date.now(), a: agora(k), ...r });
   guarda(LOCAL + 'fila', Object.fromEntries(fila)); desenhar(); enviar();
-  if (msg) avisar(msg, () => { for (const [k, r] of antes) fila.set(k, r ? { ...r } : { st: 'nada', e: null, m: '', q: 1, o: '', p: '', t: Date.now() }); guarda(LOCAL + 'fila', Object.fromEntries(fila)); desenhar(); enviar(); if (atual) mostrar(atual); });
+  if (msg) avisar(msg, () => { for (const [k, r] of antes) fila.set(k, { ...(r || { st: 'nada', e: null, m: '', q: 1, o: '', p: '', t: Date.now() }), a: agora(k) }); guarda(LOCAL + 'fila', Object.fromEntries(fila)); desenhar(); enviar(); if (atual) mostrar(atual); });
 }
 let tt; function avisar(m, desf) { const t = $('toast'); t.firstElementChild.textContent = m; t.lastElementChild.hidden = !desf; t.lastElementChild.onclick = () => { t.hidden = true; desf(); }; t.hidden = false; clearTimeout(tt); tt = setTimeout(() => t.hidden = true, 7000); }
 
-// ---------- lista deste aparelho ----------
-// Fora do Claude não há banco de dados: as marcações ficam guardadas no navegador de cada aparelho.
-const enviar = () => {};
-function estado() {
-  const a = $('aviso'); let ok = true; try { localStorage.setItem(LOCAL + 'x', '1'); localStorage.removeItem(LOCAL + 'x'); } catch { ok = false; }
-  a.textContent = ok ? '' : 'Este navegador não está guardando as marcações. Saia do modo anônimo antes de conferir.'; a.hidden = ok;
+// ---------- lista da loja ----------
+// Com o config.js preenchido, todos os aparelhos usam a mesma lista (Firebase, por REST e eventos).
+// Toda marcação entra primeiro na fila deste aparelho; só sai dela quando o banco confirma.
+const C = window.CONFIG || {}, LIGA = !!(C.banco && C.chave), BANCO = (C.banco || '').replace(/\/+$/, '');
+let sessao = pega(LOCAL + 'sessao'), fonte = null, recebeu = false, vivo = 0, ocupado = false, tentar, religar, arv = { conf: {}, precos: null }, versao = null;
+const semRede = e => !(e && e.motivo);
+async function pede(u, o) {
+  const r = await fetch(u, o), j = await r.json().catch(() => null);
+  if (r.ok) return j; const m = String(j?.error?.message || j?.error || r.status); throw Object.assign(new Error(m), { motivo: m, status: r.status });
 }
+async function entrar(senha) {
+  const j = await pede(`https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword?key=${C.chave}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: C.email, password: senha, returnSecureToken: true }) });
+  guardaSessao(j.refreshToken, j.idToken, j.expiresIn);
+}
+function guardaSessao(rt, id, s) { sessao = { rt, id, ate: Date.now() + (s - 120) * 1000 }; guarda(LOCAL + 'sessao', sessao); }
+function sair(m) { sessao = null; guarda(LOCAL + 'sessao'); fonte?.close(); fonte = null; recebeu = false; estado(); if (m) $('senhamsg').textContent = m; }
+let renova; async function cracha() {
+  if (!sessao) throw Object.assign(new Error('sem sessão'), { motivo: 'sessao' });
+  if (Date.now() < sessao.ate) return sessao.id;
+  return renova ||= (async () => {
+    try { const j = await pede(`https://securetoken.googleapis.com/v1/token?key=${C.chave}`, { method: 'POST', body: new URLSearchParams({ grant_type: 'refresh_token', refresh_token: sessao.rt }) }); guardaSessao(j.refresh_token, j.id_token, j.expires_in); return sessao.id; }
+    catch (e) { if (e.status === 400) sair('Digite a senha da loja de novo.'); throw e; } finally { renova = null; }
+  })();
+}
+// guarda o que veio do banco e só redesenha se algo mudou
+function chegou(path, data) {
+  const p = path.split('/').filter(Boolean); let mudou = false;
+  const um = (k, r) => { const c = k.slice(1), v = JSON.stringify(r ?? null); if (v === JSON.stringify(arv.conf[k] ?? null)) return; r ? arv.conf[k] = r : delete arv.conf[k]; r ? nuvem.set(c, { e: null, m: '', q: 1, o: '', p: '', ...r }) : nuvem.delete(c); mudou = true; };
+  const conf = d => { for (const k in d || {}) um(k, d[k]); };
+  if (!p.length) { for (const k in arv.conf) if (!data?.conf?.[k]) um(k, null); conf(data?.conf); arv.precos = data?.precos || null; }
+  else if (p[0] === 'conf') { if (p.length === 1) conf(data); else if (p.length === 2) um(p[1], data); else return ouvir(); }
+  else if (p[0] === 'precos') { if (p.length === 1) arv.precos = data; else return ouvir(); }
+  if (mudou) { desenhar(); if (atual && !$('valor') && !$('nomenovo')) mostrar(atual); }
+  buscarPrecos();
+}
+async function ouvir() {
+  clearTimeout(religar); if (!LIGA || !sessao) return estado();
+  try {
+    const t = await cracha(); fonte?.close(); const f = fonte = new EventSource(`${BANCO}/lista.json?auth=${encodeURIComponent(t)}`); vivo = Date.now();
+    const ev = (n, fn) => f.addEventListener(n, e => { if (f !== fonte) return; vivo = Date.now(); fn(e); });
+    ev('put', e => { const { path, data } = JSON.parse(e.data); chegou(path, data); recebeu = true; estado(); enviar(); });
+    ev('patch', e => { const { path, data } = JSON.parse(e.data), b = path.replace(/\/$/, ''); for (const k in data) chegou(`${b}/${k}`, data[k]); });
+    ev('keep-alive', () => {});
+    ev('auth_revoked', () => { if (sessao) sessao.ate = 0; ouvir(); });
+    ev('cancel', () => { f.close(); recebeu = false; estado('A senha entrou, mas o banco recusou a leitura. Confira as regras do Firebase.'); });
+    f.onerror = async () => {
+      if (f !== fonte) return; recebeu = false; estado(); if (f.readyState !== 2) return; clearTimeout(religar); religar = setTimeout(ouvir, 6000);
+      try { await pede(`${BANCO}/lista/precos.json?auth=${encodeURIComponent(t)}`); } catch (e) { if (f !== fonte || e.status !== 401) return; if (sessao) sessao.ate = 0; if (/permission/i.test(e.motivo)) estado('A senha está certa, mas o banco recusou a leitura. Confira as regras no Firebase.'); }
+    };
+  } catch (e) { recebeu = false; estado(); if (sessao) religar = setTimeout(ouvir, 8000); }
+}
+async function enviar() {
+  if (!LIGA || !sessao || !recebeu || ocupado || !fila.size) return estado();
+  ocupado = true; let ok = true;
+  const lote = [...fila].filter(([k, r]) => { const n = nuvem.get(k); if (alt(n) > alt(r)) { fila.delete(k); return false; } return true; }).slice(0, 300);
+  try {
+    if (lote.length) await pede(`${BANCO}/lista/conf.json?auth=${encodeURIComponent(await cracha())}`, { method: 'PATCH', body: JSON.stringify(Object.fromEntries(lote.map(([k, r]) => ['c' + k, r]))) });
+    for (const [k, r] of lote) { if (alt(nuvem.get(k)) < alt(r)) nuvem.set(k, r); if (fila.get(k) === r) fila.delete(k); }
+  } catch (e) { ok = false; if (e.status === 401 && sessao) sessao.ate = 0; }
+  guarda(LOCAL + 'fila', Object.fromEntries(fila)); ocupado = false; estado();
+  if (fila.size) { clearTimeout(tentar); tentar = setTimeout(enviar, ok ? 200 : 7000); }
+}
+// catálogo de preços enviado por um aparelho vale para todos
+let baixando = null; async function buscarPrecos() {
+  const m = arv.precos; if (!m || m.v === versao || m.v === baixando || m.data < dataPreco) return; baixando = m.v;
+  try { const t = await pede(`${BANCO}/catalogo/${m.v}.json?auth=${encodeURIComponent(await cracha())}`); if (t) { versao = m.v; guarda(LOCAL + 'cat', { data: m.data, txt: t, v: m.v }); usarCatalogo(lerCsv(t, ';'), m.data); desenhar(); if (atual && !$('valor')) mostrar(produtos.get(atual.k) || atual); } } catch { setTimeout(buscarPrecos, 9000); } finally { baixando = null; }
+}
+async function publicarPrecos(txt, data, n) {
+  const v = 'v' + Date.now(), velho = arv.precos?.v, t = encodeURIComponent(await cracha());
+  await pede(`${BANCO}/catalogo/${v}.json?auth=${t}`, { method: 'PUT', body: JSON.stringify(txt) }); versao = v;
+  await pede(`${BANCO}/lista/precos.json?auth=${t}`, { method: 'PUT', body: JSON.stringify({ v, data, n, t: Date.now() }) });
+  if (velho) pede(`${BANCO}/catalogo/${velho}.json?auth=${t}`, { method: 'DELETE' }).catch(() => {}); return v;
+}
+function estado(msg) {
+  const a = $('aviso'); let m = msg || ''; try { localStorage.setItem(LOCAL + 'x', '1'); localStorage.removeItem(LOCAL + 'x'); } catch { m ||= 'Este navegador não está guardando as marcações. Saia do modo anônimo antes de conferir.'; }
+  if (!m && LIGA && sessao && !recebeu) m = fila.size ? `Sem conexão com a lista: ${fila.size} ${fila.size > 1 ? 'marcações serão enviadas' : 'marcação será enviada'} quando voltar.` : vivo ? 'Conectando à lista da loja…' : '';
+  a.textContent = m; a.hidden = !m; $('entrada').hidden = !LIGA || !!sessao; $('ligada').hidden = !LIGA || !sessao; $('ligadotxt').textContent = recebeu ? 'Este aparelho está ligado à lista da loja. O que alguém marcar aparece em todos.' : 'Este aparelho está sem conexão com a lista da loja.';
+  $('sub').textContent = `Preços de ${dia(dataPreco)} · ${LIGA && sessao && recebeu ? 'lista da loja ligada' : mil(ordem.length) + ' produtos'}`;
+}
+$('entrada').addEventListener('submit', async e => {
+  e.preventDefault(); const c = $('senha'), m = $('senhamsg'), b = $('entrabt'); if (!c.value) return; b.disabled = true; m.textContent = 'Entrando…';
+  try { await entrar(c.value); c.value = ''; m.textContent = ''; estado(); ouvir(); }
+  catch (er) { m.textContent = semRede(er) ? 'Sem internet. Tente de novo.' : /PASSWORD|CREDENTIALS|EMAIL_NOT_FOUND/.test(er.motivo) ? 'Senha errada.' : /TOO_MANY/.test(er.motivo) ? 'Muitas tentativas. Espere alguns minutos.' : 'O Firebase recusou a entrada: ' + er.motivo; }
+  b.disabled = false;
+});
+$('sairbt').onclick = () => { if (fila.size) return avisar('Espere as marcações serem enviadas antes de desligar.'); sair(); nuvem.clear(); arv = { conf: {}, precos: null }; desenhar(); ir('conferir'); };
+document.addEventListener('visibilitychange', () => { if (!document.hidden && sessao && Date.now() - vivo > 20000) ouvir(); });
+addEventListener('online', () => sessao && ouvir()); setInterval(() => { if (!document.hidden && sessao && Date.now() - vivo > 75000) ouvir(); }, 20000);
 const baixar = { save({ filename, data }) { const u = URL.createObjectURL(data instanceof Blob ? data : new Blob([data])), l = h('a', { href: u, download: filename }); document.body.append(l); l.click(); l.remove(); setTimeout(() => URL.revokeObjectURL(u), 60000); } };
 
 // ---------- código de barras ----------
@@ -268,17 +351,15 @@ $('csv').addEventListener('change', async e => {
 });
 async function aplicar(out, data, m, b) {
   b.disabled = true; b.textContent = 'Salvando…'; const txt = out.map(l => l.map(x => /["\n]/.test(x) ? `"${x.replace(/"/g, '""')}"` : x).join(';') + '\n').join('');
-  guarda(LOCAL + 'cat', { data, txt });
-  usarCatalogo(out, data); desenhar();
-  m.replaceChildren(h('div', { class: 'nota pilha' }, h('p', {}, h('b', {}, `Preços de ${dia(data)} em uso neste aparelho. `), 'Para os outros aparelhos também receberem, baixe o arquivo abaixo e troque o produtos.csv no GitHub.'),
-    h('div', {}, h('button', { class: 'b m', onclick: () => baixar.save({ filename: 'produtos.csv', data: `codigo;produto;un;preco;alterado;etiqueta;vende;${data}
-${txt}` }) }, 'Baixar produtos.csv'))));
+  let v = null; if (LIGA && sessao) try { v = await publicarPrecos(txt, data, out.length); } catch { b.disabled = false; b.textContent = 'Tentar de novo'; return avisar('Não consegui salvar na lista da loja. Confira a internet.'); }
+  guarda(LOCAL + 'cat', { data, txt, v }); usarCatalogo(out, data); desenhar();
+  m.replaceChildren(h('div', { class: 'nota pilha' }, h('p', {}, h('b', {}, `Preços de ${dia(data)} em uso ${v ? 'em todos os aparelhos ligados' : 'neste aparelho'}. `), v ? '' : 'Para os outros aparelhos também receberem, baixe o arquivo abaixo e troque o produtos.csv no GitHub.'),
+    v ? '' : h('div', {}, h('button', { class: 'b m', onclick: () => baixar.save({ filename: 'produtos.csv', data: `codigo;produto;un;preco;alterado;etiqueta;vende;${data}\n${txt}` }) }, 'Baixar produtos.csv'))));
 }
 
 // ---------- telas ----------
 function desenhar() {
   const n = paraImprimir().reduce((s, x) => s + (x.r.q || 1), 0); $('nimp').textContent = mil(n);
-  $('sub').textContent = `Preços de ${dia(dataPreco)} · ${mil(ordem.length)} produtos`;
   if (aba === 'imprimir') telaImprimir(); else if (aba === 'andamento') telaAndamento(); else if (!atual && !$('nomenovo')) mostrar(null); estado();
 }
 function ir(a) { if (a === aba) return; if (fluxo && a !== 'conferir') fechar(); aba = a; for (const s of ['conferir', 'imprimir', 'andamento']) $(s).hidden = s !== a; document.querySelectorAll('nav button').forEach(b => b.dataset.aba === a ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current')); if (location.hash.slice(1) !== a) history.replaceState(null, '', '#' + a); scrollTo(0, 0); desenhar(); }
@@ -289,11 +370,12 @@ async function iniciar(s) {
   try {
     const [a, b] = await Promise.all(['produtos.csv', 'conferidos.csv'].map(async u => { const r = await fetch(u); if (!r.ok) throw u; return lerCsv(await r.text(), ';'); }));
     const cab = a.shift(), g = pega(LOCAL + 'cat'); b.shift(); if (/^\d{4}-\d\d-\d\d$/.test(cab[7])) dataPreco = cab[7];
-    if (g && g.data > dataPreco) usarCatalogo(lerCsv(g.txt, ';'), g.data); else { usarCatalogo(a, dataPreco); guarda(LOCAL + 'cat'); } b.forEach(([c, e, st, m, q, o, d], i) => { const [y, mo, x] = d.split('-').map(Number); base.set(ch(c), { e: e ? +e : null, st, m, q: +q, o, p: '', t: +new Date(y, mo - 1, x) + i }); });
+    if (g && (g.data > dataPreco || (LIGA && g.v && g.data === dataPreco))) { usarCatalogo(lerCsv(g.txt, ';'), g.data); versao = g.v || null; } else { usarCatalogo(a, dataPreco); guarda(LOCAL + 'cat'); } b.forEach(([c, e, st, m, q, o, d], i) => { const [y, mo, x] = d.split('-').map(Number); base.set(ch(c), { e: e ? +e : null, st, m, q: +q, o, p: '', t: +new Date(y, mo - 1, x) + i }); });
   } catch { $('sub').textContent = 'Não consegui carregar os preços. Atualize a página.'; return; }
   const alvo = s?.aba || location.hash.slice(1); if (['imprimir', 'andamento'].includes(alvo)) ir(alvo);
   desenhar(); if (s?.k && produtos.get(s.k)) { mostrar(produtos.get(s.k)); vendo(true); } if (s?.q) { $('busca').value = s.q; $('busca').dispatchEvent(new Event('input')); }
   if (matchMedia('(pointer:fine)').matches && aba === 'conferir') $('busca').focus({ preventScroll: true });
+  estado(); ouvir();
 }
 iniciar();
 }

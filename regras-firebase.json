@@ -1,0 +1,6 @@
+{
+  "rules": {
+    ".read": "auth != null && auth.token.email === 'loja01@etiquetas.app'",
+    ".write": "auth != null && auth.token.email === 'loja01@etiquetas.app'"
+  }
+}

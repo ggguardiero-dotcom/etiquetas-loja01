@@ -38,6 +38,11 @@ nav b{display:inline-block;min-width:26px;padding:0 7px;margin-left:4px;border-r
 <header class="topo"><div><div class="t"><h1>Etiquetas Loja 01</h1><p id="sub">Carregando os preços…</p></div></div></header>
 <nav aria-label="Seções"><button data-aba="conferir" aria-current="page">Conferir</button><button data-aba="imprimir">Imprimir<b id="nimp">…</b></button><button data-aba="andamento">Andamento</button></nav>
 <div class="aviso" id="aviso" role="status" hidden></div>
+<style>
+#entrada{background:var(--ama);color:var(--pre);padding:16px max(16px,env(safe-area-inset-right,0px)) 16px max(16px,env(safe-area-inset-left,0px))}
+#entrada>div{max-width:1160px;margin:auto;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end}#entrada label{flex:1 1 240px;display:grid;gap:6px;font-weight:700}#entrada .in{background:#fff;color:#14171f;border-color:#17140a}#entrada p{flex:1 1 100%;font-weight:600}#entrada p:empty{display:none}
+</style>
+<form id="entrada" hidden><div><input type="email" name="email" autocomplete="username" value="loja01@etiquetas.app" hidden><label>Senha da loja, para usar a mesma lista em todos os aparelhos<input class="in" id="senha" type="password" autocomplete="current-password"></label><button class="b" id="entrabt">Ligar este aparelho</button><p id="senhamsg" role="status"></p></div></form>
 <main>
 
 <style>
@@ -115,6 +120,7 @@ details{border-top:1px solid var(--lin);margin-top:28px}summary{padding:16px 0;f
     <div class="pilha"><h3>Atualizar os preços</h3><p class="mut">Exporte do sistema o mesmo arquivo CSV de conferência e envie aqui. As etiquetas já conferidas que ficarem com preço antigo entram sozinhas na lista de impressão.</p>
       <div class="fx"><span class="b m foto">Escolher o arquivo CSV<input type="file" id="csv" accept=".csv,text/csv" aria-label="Escolher o arquivo CSV de preços"></span></div><div id="csvmsg" role="status"></div></div>
     <div id="semcad"></div>
+    <div class="pilha" id="ligada" hidden><h3>Lista da loja</h3><p class="mut" id="ligadotxt"></p><div><button class="b s m" id="sairbt">Desligar este aparelho</button></div></div>
   </div>
 </div></section>
 </main>
@@ -126,6 +132,7 @@ details{border-top:1px solid var(--lin);margin-top:28px}summary{padding:16px 0;f
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jsbarcode/3.11.6/JsBarcode.all.min.js"></script>
 <script src="leitor.js"></script>
+<script src="config.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

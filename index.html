@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Etiquetas Loja 01</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1320);--ink:light-dark(#14171f,#eef1f7);--mut:light-dark(#555c6b,#a9b2c4);--lin:light-dark(#d9dde6,#2b3448);--cx:light-dark(#f1f3f7,#182033);--azul:light-dark(#1a4fae,#1a4fae);--link:light-dark(#1a4fae,#8db4ff);--ama:#ffe100;--pre:#17140a;--ver:light-dark(#c01f17,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+h1,h2,h3,p{margin:0}h2{font-size:24px;line-height:1.15;font-weight:750}h3{font-size:18px;line-height:1.25;font-weight:700}
+button,input,summary{font:inherit;color:inherit}button{cursor:pointer}
+.b{min-height:48px;padding:10px 18px;border:2px solid var(--azul);background:var(--azul);color:#fff;font-weight:700;border-radius:6px}
+.b.s{background:transparent;color:var(--link);border-color:var(--link)}.b.a{background:var(--ama);border-color:var(--ama);color:var(--pre)}.b.m{min-height:44px;padding:8px 14px}
+.b:disabled{opacity:.5;cursor:default}:focus-visible{outline:3px solid var(--ama);outline-offset:2px;box-shadow:0 0 0 2px #000}
+.in{width:100%;min-height:48px;padding:10px 14px;font-size:16px;border:2px solid var(--lin);border-radius:6px;background:var(--bg)}
+.mut{color:var(--mut)}.ver{color:var(--ver);font-weight:700}.fx{display:flex;flex-wrap:wrap;gap:10px;align-items:center}[hidden]{display:none!important}
+main{max-width:1160px;margin:auto;padding:20px max(16px,env(safe-area-inset-right,0px)) 32px max(16px,env(safe-area-inset-left,0px))}
+.pilha{display:grid;gap:16px;align-content:start}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.topo{background:var(--azul);color:#fff;padding:max(12px,env(safe-area-inset-top,0px)) 16px 12px}
+.topo>div{max-width:1160px;margin:auto;display:flex;align-items:center;gap:14px}
+.topo h1{font-size:22px;line-height:1.1;font-weight:800;font-stretch:88%}.topo p{font-size:14px;opacity:.92}.topo .t{flex:1}
+nav{position:fixed;inset:auto 0 0;z-index:5;display:grid;grid-template-columns:repeat(3,1fr);background:var(--bg);border-top:1px solid var(--lin);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav button{border:0;background:none;min-height:60px;font-weight:650;color:var(--mut);border-top:4px solid transparent}
+nav button[aria-current=page]{color:var(--ink);border-top-color:var(--azul)}
+nav b{display:inline-block;min-width:26px;padding:0 7px;margin-left:4px;border-radius:13px;background:var(--ama);color:var(--pre);font-size:14px;line-height:24px}
+.aviso{background:var(--cx);border-bottom:1px solid var(--lin);padding:10px 16px;font-size:15px;text-align:center}
+@media(min-width:800px){body{padding-bottom:32px}nav{position:static;grid-template-columns:repeat(3,auto);justify-content:center;gap:28px}nav button{min-height:52px;border-top:0;border-bottom:4px solid transparent}nav button[aria-current=page]{border-bottom-color:var(--azul)}}
+</style>
+<header class="topo"><div><div class="t"><h1>Etiquetas Loja 01</h1><p id="sub">Carregando os preços…</p></div></div></header>
+<nav aria-label="Seções"><button data-aba="conferir" aria-current="page">Conferir</button><button data-aba="imprimir">Imprimir<b id="nimp">…</b></button><button data-aba="andamento">Andamento</button></nav>
+<div class="aviso" id="aviso" role="status" hidden></div>
+<main>
+
+<style>
+#conferir{display:grid;gap:22px}
+@media(max-width:799px){#conferir.vendo>:first-child{display:none}}
+@media(min-width:800px){#conferir{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px}}
+.cam{position:relative;aspect-ratio:4/3;background:#0b0d12;color:#fff;border-radius:8px;overflow:hidden;display:grid;place-items:center;text-align:center}
+.cam video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cam .mira{position:absolute;inset:27% 6%;border:3px solid var(--ama);border-radius:6px;pointer-events:none}
+.cam .mira::after{content:"";position:absolute;left:4%;right:4%;top:50%;height:2px;background:#ff3b30}
+.cam .ini{padding:20px;display:grid;gap:12px;justify-items:center;position:relative}.cam .ini svg{width:min(210px,56%);height:auto}
+.cam .luz{position:absolute;right:10px;bottom:10px;background:#000a;border:1px solid #fff8;color:#fff;border-radius:6px;min-height:44px;padding:6px 12px}
+.foto{position:relative;display:inline-flex;align-items:center}.foto input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}
+.foto:focus-within{outline:3px solid var(--ama);outline-offset:2px}
+.linha{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--lin);padding:12px 2px;min-height:52px;align-items:baseline}
+.linha:hover{background:var(--cx)}.linha b{font-weight:650;font-stretch:88%}.linha i{font-style:normal;font-weight:750;font-variant-numeric:tabular-nums}.linha small{grid-column:1/-1;font-size:14px;color:var(--mut)}
+.etq{background:var(--ama);color:var(--pre);padding:16px 16px 14px;border-radius:4px;box-shadow:0 2px 0 #0003;display:grid;gap:12px}
+.etq .n{font-weight:700;font-stretch:80%;font-size:20px;line-height:1.15;text-transform:uppercase}
+.etq .r{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:10px 18px}
+.cb{flex:1 1 220px;max-width:300px}.cb svg{display:block;width:100%;height:56px}.cb span{display:block;text-align:center;font-size:15px;letter-spacing:.12em;font-variant-numeric:tabular-nums}
+.pr{font-weight:800;font-stretch:84%;font-size:60px;line-height:.86;font-variant-numeric:tabular-nums;white-space:nowrap;margin-left:auto}.pr small{font-size:20px;vertical-align:top;line-height:1.2;margin-right:5px}
+.nota{background:var(--cx);padding:12px 14px;border-radius:6px;font-size:15px}
+.op{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.op .b{width:100%;min-height:56px}
+.ch{display:flex;flex-wrap:wrap;gap:8px}.ch button{min-height:44px;padding:8px 14px;border:2px solid var(--lin);background:none;border-radius:22px;font-weight:600}.ch button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.qt{display:inline-flex;align-items:center;gap:6px}.qt button{width:44px;height:44px;border:2px solid var(--lin);background:none;border-radius:6px;font-size:20px}.qt output{min-width:34px;text-align:center;font-weight:700}
+label.c{display:grid;gap:6px;font-weight:600}
+</style>
+<section id="conferir">
+  <div class="pilha">
+    <div class="cam" id="cam">
+      <video id="video" playsinline muted hidden></video><div class="mira" id="mira" hidden></div>
+      <div class="ini" id="ini">
+        <svg viewBox="0 0 120 52" aria-hidden="true"><rect width="120" height="52" rx="3" fill="#ffe100"/><path d="M10 10h3v30h-3zM16 10h2v30h-2zM21 10h5v30h-5zM29 10h2v30h-2zM34 10h3v30h-3zM41 10h2v30h-2zM46 10h6v30h-6zM55 10h2v30h-2zM60 10h4v30h-4zM67 10h2v30h-2zM72 10h3v30h-3zM79 10h5v30h-5zM87 10h2v30h-2zM92 10h3v30h-3zM98 10h2v30h-2zM104 10h6v30h-6z" fill="#17140a"/><path d="M4 26h112" stroke="#e0281e" stroke-width="2"/></svg>
+        <button class="b a" id="abrir">Abrir câmera</button>
+        <p id="camtxt">Aponte para o código do produto ou da etiqueta.</p>
+      </div>
+      <button class="luz" id="luz" hidden>Luz</button>
+    </div>
+    <div class="fx"><span class="b s m foto">Ler de uma foto<input type="file" id="foto" accept="image/*" capture="environment" aria-label="Ler o código de uma foto"></span><button class="b s m" id="fechar" hidden>Fechar câmera</button><span id="fotomsg" class="mut" role="status"></span></div>
+    <label class="c">Ou digite o código ou o nome<input class="in" id="busca" type="search" autocomplete="off" enterkeyhint="search" placeholder="Ex.: 7894900027013 ou coca 2l"></label>
+    <div id="achados"></div>
+    <label class="c">Quem está conferindo (opcional)<input class="in" id="quem" autocomplete="given-name" maxlength="30" placeholder="Seu primeiro nome"></label>
+  </div>
+  <div class="pilha" id="prod" aria-live="polite"></div>
+</section>
+
+<style>
+#lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:22px 20px;margin-top:20px}
+.imp{display:grid;gap:10px;align-content:start;content-visibility:auto;contain-intrinsic-size:auto 300px}
+.imp .etq{padding:12px 14px;gap:8px}.imp .etq .n{font-size:17px;min-height:2.3em}.imp .pr{font-size:42px}.imp .pr small{font-size:16px}.imp .cb{flex-basis:190px;max-width:220px}.imp .cb svg{height:46px}
+.imp p{font-size:15px}
+.acoes{position:relative;display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+details{border-top:1px solid var(--lin);margin-top:28px}summary{padding:16px 0;font-weight:700;font-size:18px;min-height:52px}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;padding:12px 0;border-bottom:1px solid var(--lin);align-items:center}.item p{font-size:15px}
+.vazio{background:var(--cx);padding:28px 20px;border-radius:8px;margin-top:20px}
+</style>
+<section id="imprimir" hidden>
+  <h2 id="imptit"></h2><p class="mut" id="impsub" style="margin:6px 0 14px"></p>
+  <div class="ch" id="filtros"></div>
+  <div class="acoes"><button class="b m" id="pdf" hidden>Baixar etiquetas em PDF</button><button class="b s m" id="mandar" hidden>Enviar a lista</button><button class="b s m" id="copiar">Copiar os códigos</button><button class="b s m" id="todas"></button></div>
+  <div id="lista"></div><div class="acoes"><button class="b s m" id="mais" hidden>Mostrar mais</button></div>
+  <details id="dret"><summary></summary><div></div></details>
+  <details id="dimp"><summary></summary><div></div></details>
+</section>
+
+<style>
+.prog{background:var(--azul);color:#fff;border-radius:8px;padding:22px 20px;display:grid;gap:14px}.prog b{font-size:clamp(44px,11vw,72px);line-height:.9;font-weight:800;font-stretch:84%}
+.bar{height:18px;background:#ffffff38;border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ama)}
+#andamento>div{display:grid;gap:32px}@media(min-width:800px){#andamento>div{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}}
+</style>
+<section id="andamento" hidden><div>
+  <div class="pilha"><div class="prog"><p><b id="feitos"></b></p><p id="feitostxt"></p><div class="bar"><i id="barra"></i></div><p id="hoje"></p></div>
+    <div><h3>Faltam conferir, começando pelos mais vendidos</h3><div id="faltam"></div><button class="b s m" id="faltamais" style="margin-top:14px">Mostrar mais</button></div></div>
+  <div class="pilha">
+    <div class="pilha"><h3>Atualizar os preços</h3><p class="mut">Exporte do sistema o mesmo arquivo CSV de conferência e envie aqui. As etiquetas já conferidas que ficarem com preço antigo entram sozinhas na lista de impressão.</p>
+      <div class="fx"><span class="b m foto">Escolher o arquivo CSV<input type="file" id="csv" accept=".csv,text/csv" aria-label="Escolher o arquivo CSV de preços"></span></div><div id="csvmsg" role="status"></div></div>
+    <div id="semcad"></div>
+  </div>
+</div></section>
+</main>
+<style>
+#toast{position:fixed;left:50%;translate:-50% 0;bottom:calc(76px + env(safe-area-inset-bottom,0px));z-index:9;background:var(--ink);color:var(--bg);border-radius:8px;padding:8px 8px 8px 16px;display:flex;gap:12px;align-items:center;width:max-content;max-width:calc(100vw - 32px)}
+#toast button{border:0;background:none;font-weight:800;min-height:44px;padding:0 12px;text-decoration:underline}
+</style>
+<div id="toast" role="status" hidden><span></span><button>Desfazer</button></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jsbarcode/3.11.6/JsBarcode.all.min.js"></script>
+<script src="leitor.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

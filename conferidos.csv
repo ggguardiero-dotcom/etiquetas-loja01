@@ -1,0 +1,565 @@
+codigo;etiqueta;situacao;motivo;qtd;nota;dia
+7896004011608;17.99;ok;;1;;2026-12-22
+7898909299082;8.99;ok;;1;;2026-12-22
+7898909299112;8.99;ok;;1;;2026-12-22
+7898909299099;8.99;ok;;1;;2026-12-22
+7898909299105;8.99;ok;;1;;2026-12-22
+7898909299136;8.99;ok;;1;Etiqueta está junto de produtos Seven Boys;2026-12-22
+7891193010012;9.29;ok;;1;;2026-12-22
+7891193010074;9.29;ok;;1;;2026-12-22
+7891193010081;9.29;ok;;1;;2026-12-22
+444;9.99;ok;;1;;2026-12-22
+7892504595525;13.99;ok;;1;;2026-12-22
+7892504595518;6.99;ok;;1;;2026-12-22
+7892504596973;10.99;ok;;1;;2026-12-22
+6;22.99;ok;;1;;2026-12-23
+138;27.99;ok;;1;;2026-12-22
+136;10.99;ok;;1;;2026-12-22
+137;0.99;ok;;1;;2026-12-22
+142;30.99;ok;;1;;2026-12-22
+160;12.49;ok;;1;;2026-12-22
+141;1.10;ok;;1;;2026-12-22
+179;9.59;ok;;1;;2026-12-23
+5025;7.99;ok;;1;;2026-12-23
+5064;7.99;ok;;1;;2026-12-23
+5028;5.69;ok;;1;;2026-12-22
+5057;20.99;ok;;1;;2026-12-22
+177;22.99;ok;;1;;2026-12-22
+5040;11.49;ok;;1;;2026-12-22
+5027;7.99;ok;;1;;2026-12-22
+5039;6.49;ok;;1;;2026-12-22
+175;39.99;ok;;1;A etiqueta mostra o preço de 100 g (3,99);2026-12-22
+140;13.49;ok;;1;;2026-12-23
+139;7.99;ok;;1;;2026-12-22
+7891021001885;6.29;ok;;1;;2026-12-22
+7891021001946;5.89;ok;;1;;2026-12-23
+7891000307083;9.99;ok;;1;;2026-12-22
+7897503700154;18.99;ok;;1;;2026-12-22
+7893198618736;7.69;ok;;1;;2026-12-22
+7897503700017;31.99;ok;;1;;2026-12-22
+7897503700581;31.99;ok;;1;;2026-12-22
+7897503700680;15.59;ok;;1;;2026-12-23
+7898154510017;17.99;ok;;1;;2026-12-22
+7898154510024;33.99;ok;;1;;2026-12-22
+7896324400021;35.99;ok;;1;;2026-12-22
+7897503700062;26.99;ok;;1;;2026-12-23
+7898312010052;23.79;ok;;1;;2026-12-22
+7896324400014;17.99;ok;;1;;2026-12-22
+7898312010014;11.79;ok;;1;Acima da etiqueta está um café de 500g que parece ser o Cajubá (35,99);2026-12-22
+7893198618743;8.99;ok;;1;;2026-12-22
+7891023547299;44.99;ok;;1;;2026-12-22
+7891023027043;40.69;ok;;1;;2026-12-22
+7891021000925;7.89;ok;;1;;2026-12-22
+7891021000949;13.99;ok;;1;;2026-12-22
+7891021002103;5.49;ok;;1;;2026-12-22
+7896183909789;7.99;ok;;1;;2026-12-22
+7891000111161;13.29;ok;;1;;2026-12-22
+7896004007366;14.99;ok;;1;;2026-12-22
+7892840819507;13.99;ok;;1;;2026-12-22
+7894321711171;9.99;ok;;1;;2026-12-22
+7891000412855;16.29;ok;;1;;2026-12-22
+7891104393104;5.79;ok;;1;;2026-12-22
+7896094910904;15.99;ok;;1;;2026-12-23
+7891098000026;10.29;ok;;1;;2026-12-22
+7897005102364;4.99;ok;;1;;2026-12-22
+7891000369340;10.99;ok;;1;;2026-12-22
+7892840815752;7.99;ok;;1;Acima da etiqueta está a aveia Nestlé (6,99);2026-12-22
+7891000102626;6.99;ok;;1;;2026-12-22
+7896183910136;7.69;ok;;1;;2026-12-22
+7896051130123;26.69;ok;;1;;2026-12-22
+7891000393284;32.89;ok;;1;Há outro cadastro deste produto (7891000399590), com outro preço: passar a lata no leitor;2026-12-22
+7891000325858;32.89;ok;;1;Há outro cadastro deste produto (7891000340981), com outro preço: passar a lata no leitor;2026-12-22
+7896434920631;7.49;ok;;1;;2026-12-22
+7896051111016;9.99;ok;;1;;2026-12-22
+7896036000717;9.99;ok;;1;;2026-12-22
+7896036000793;4.69;ok;;1;Mudar de lugar: acima da etiqueta está o Elefante de 300g (9,99);2026-12-22
+7896051165491;8.99;ok;;1;Acima da etiqueta está o extrato Elefante 300g (9,99);2026-12-22
+7896036099988;3.69;ok;;1;Acima da etiqueta estão sachês que parecem ser o Fugini (2,99);2026-12-22
+7897517206086;2.99;ok;;1;;2026-12-22
+7896417204642;6.49;ok;;1;;2026-12-22
+7896021300433;6.99;ok;;1;;2026-12-23
+7896417204635;6.49;ok;;1;Mudar de lugar: acima da etiqueta está o Pena Santa Amália (6,99);2026-12-22
+7896417204901;6.49;ok;;1;;2026-12-22
+7896021300440;6.99;ok;;1;;2026-12-23
+7896021300051;6.99;ok;;1;;2026-12-23
+7896021300044;6.99;ok;;1;;2026-12-22
+7898956651109;6.99;ok;;1;;2026-12-22
+7896005278314;10.99;ok;;1;Mudar de lugar: acima da etiqueta está uma lasanha que parece ser a Vilma (12,99);2026-12-22
+7896417204666;12.99;ok;;1;Mudar de lugar: acima da etiqueta está o macarrão tipo Ninho;2026-12-22
+7891079013113;7.29;ok;;1;;2026-12-22
+7891079000205;3.89;ok;;1;;2026-12-23
+7896417203386;11.29;ok;;1;;2026-12-22
+7896417204017;6.49;ok;;1;;2026-12-22
+7896417204246;6.49;ok;;1;;2026-12-22
+7896100013018;3.99;ok;;1;;2026-12-22
+7898949924395;3.29;ok;;1;;2026-12-22
+7898949924180;11.59;ok;;1;;2026-12-22
+7898949924210;11.09;ok;;1;;2026-12-22
+7898949924555;14.19;ok;;1;Mudar de lugar: acima da etiqueta está um açúcar que parece ser o Cristal Vasconcelos 2kg (9,19);2026-12-22
+7898949924272;22.69;retirar;preco;1;Retirar a etiqueta de 22,69: está embaixo de um arroz, e o açúcar 5kg já tem outra com o preço certo;2026-12-22
+7898949924128;27.99;ok;;1;;2026-12-22
+7891910000197;9.69;ok;;1;;2026-12-23
+7891910020065;9.99;ok;;1;;2026-12-22
+7896183904739;9.69;ok;;1;;2026-12-22
+7896550720047;11.59;ok;;1;;2026-12-23
+7898949924029;14.49;ok;;1;Mudar de lugar: acima da etiqueta está o feijão preto Vasconcelos (11,59);2026-12-22
+7898949924036;11.59;ok;;1;;2026-12-23
+7898949924265;12.99;ok;;1;;2026-12-22
+7898949924289;9.19;ok;;1;;2026-12-22
+7896252000034;59.99;ok;;1;;2026-12-22
+7790070225580;25.99;ok;;1;;2026-12-22
+7896183910600;32.69;ok;;1;;2026-12-22
+5601252102433;29.99;ok;;1;;2026-12-22
+5601216120053;23.99;ok;;1;;2026-12-22
+5601216120152;42.99;ok;;1;;2026-12-22
+5601252231164;44.99;ok;;1;;2026-12-22
+7898247780006;9.99;ok;;1;;2026-12-22
+7896417204192;8.69;ok;;1;Mudar de lugar: a etiqueta está na prateleira do óleo de soja 900ml;2026-12-22
+7898324233722;4.40;ok;;1;Mudar de lugar: acima da etiqueta estão frascos que parecem ser bisnagas;2026-12-22
+7896725304027;1.10;ok;;1;;2026-12-22
+7898731141139;3.90;ok;;1;;2026-12-22
+7896725303549;1.50;ok;;1;Mudar de lugar: acima da etiqueta estão as formas de gelo (2,35);2026-12-22
+7896725305192;2.35;ok;;1;Preço por unidade, mas a etiqueta está colada em um pacote com 6;2026-12-22
+7896725341985;6.60;ok;;1;;2026-12-22
+7891112227064;2.80;ok;;1;;2026-12-23
+3039;16.50;ok;;1;;2026-12-22
+7897449703929;37.50;ok;;1;Acima da etiqueta está um recipiente de alumínio estampado que não parece ser o bule;2026-12-22
+7897449700126;32.30;ok;;1;;2026-12-22
+7898935073021;10.99;ok;;1;As caixas acima desta etiqueta e da Sto André (7,49) parecem iguais: conferir a marca na caixa;2026-12-22
+7898169914046;7.49;ok;;1;As caixas acima desta etiqueta e da Oasis (10,99) parecem iguais: conferir a marca na caixa;2026-12-22
+7897395000479;9.29;ok;;1;;2026-12-22
+7893218003603;10.99;ok;;1;Mudar de lugar: acima da etiqueta está o Cabaré Ice Limão (9,29);2026-12-22
+7894900184204;9.99;ok;;1;;2026-12-22
+7898915949001;7.99;ok;;1;;2026-12-22
+7896002111508;7.99;ok;;1;;2026-12-22
+7896045507788;5.99;ok;;1;Há garrafa na prateleira com outro código (7896045506439): passar no leitor;2026-12-22
+7891991299619;5.69;ok;;1;;2026-12-23
+7896045507429;5.99;ok;;1;;2026-12-22
+78936683;7.49;ok;;1;;2026-12-22
+78935495;6.49;ok;;1;;2026-12-22
+7898915949957;6.89;ok;;1;;2026-12-22
+7898915949155;6.99;ok;;1;;2026-12-22
+7891149108718;8.29;ok;;1;;2026-12-22
+7891149108749;6.59;ok;;1;;2026-12-22
+7891991305440;6.69;ok;;1;;2026-12-23
+7891991014762;6.99;ok;;1;Mudar de lugar: acima da etiqueta estão a Spaten e a Estrella Galicia;2026-12-22
+7898953990140;7.99;ok;;1;;2026-12-22
+7896045507696;7.99;ok;;1;;2026-12-22
+7896045506040;7.99;ok;;1;;2026-12-23
+8412598000478;6.99;ok;;1;;2026-12-22
+7894900184907;7.99;ok;;1;Conferir a lata: na foto lê-se Gin Tônica, que tem outro código e outro preço;2026-12-22
+7894900337006;9.29;ok;;1;Mudar de lugar: acima da etiqueta está a Schweppes Gin Tônica;2026-12-22
+7893218003986;8.99;ok;;1;Mudar de lugar: acima da etiqueta está a Schweppes Gin Tônica;2026-12-22
+7891991307185;7.99;ok;;1;Mudar de lugar: acima da etiqueta estão a Schweppes Gin Tônica e a Smirnoff Tropical;2026-12-22
+7891149840878;7.69;ok;;1;Mudar de lugar: acima da etiqueta está a Smirnoff Tropical (8,99);2026-12-22
+7898939384291;10.69;ok;;1;Mudar de lugar: acima da etiqueta está a Beats GT (7,69);2026-12-22
+7891991308274;4.49;ok;;1;;2026-12-22
+7891991302029;5.49;ok;;1;;2026-12-22
+7898367983790;5.29;ok;;1;;2026-12-22
+7891991295055;7.29;ok;;1;;2026-12-23
+7896045506873;6.49;ok;;1;;2026-12-22
+7896045506590;4.99;ok;;1;;2026-12-22
+7896045507610;4.99;ok;;1;Há latas com dois rótulos diferentes: passar as duas no caixa;2026-12-22
+7891991015493;4.99;ok;;1;;2026-12-22
+7891149010509;4.39;ok;;1;;2026-12-23
+7897395060107;3.29;ok;;1;;2026-12-22
+7891149104932;4.39;ok;;1;;2026-12-23
+7891149210503;7.89;ok;;1;;2026-12-22
+7898915949209;3.79;ok;;1;;2026-12-22
+7898915949674;3.79;ok;;1;;2026-12-23
+7897395099329;4.19;ok;;1;;2026-12-22
+7896045506934;3.89;ok;;1;;2026-12-22
+7896045507887;4.49;ok;;1;;2026-12-22
+7891149200504;3.99;ok;;1;;2026-12-22
+7897395001735;11.09;ok;;1;;2026-12-23
+9002490214166;19.29;ok;;1;Acima da etiqueta há também latas de 250ml, que têm outro preço;2026-12-22
+611269101713;12.99;ok;;1;Acima da etiqueta está uma lata que parece ser a Red Bull tradicional 250ml;2026-12-22
+9002490283063;12.99;ok;;1;;2026-12-22
+7897395031602;9.89;ok;;1;;2026-12-23
+7897395031657;9.89;ok;;1;;2026-12-23
+7896002100014;15.99;ok;;1;;2026-12-23
+7898964792160;58.99;ok;;1;Conferir a garrafa: a que está acima da etiqueta é âmbar e pode ser a Barril Carvalho (89,99);2026-12-22
+7898964792023;89.99;ok;;1;Mudar de lugar: acima da etiqueta está a cachaça Cabaré transparente;2026-12-22
+7898964792108;55.99;ok;;1;Mudar de lugar: acima da etiqueta está a cachaça Cabaré transparente;2026-12-22
+7898377661992;51.99;ok;;1;Inverter com a etiqueta da Cabaré Ouro (52,99): acima desta está a garrafa âmbar;2026-12-22
+7898377661978;52.99;ok;;1;Inverter com a etiqueta da Cabaré Prata (51,99): acima desta está a garrafa transparente;2026-12-22
+7896010000016;34.90;ok;;1;;2026-12-22
+7891050000903;45.99;ok;;1;;2026-12-22
+7893218000473;49.99;ok;;1;;2026-12-22
+7896685200780;21.69;ok;;1;;2026-12-22
+7896685200643;21.69;ok;;1;Conferir a garrafa: a que está acima da etiqueta é azul e parece ser a Skyy (41,99);2026-12-22
+7896010004502;41.99;ok;;1;Conferir a garrafa: acima da etiqueta há uma garrafa escura;2026-12-22
+7891125000074;35.99;ok;;1;;2026-12-22
+7896888900012;18.99;ok;;1;Mudar de lugar: acima da etiqueta está uma garrafa que parece ser o Paratudo (18,59);2026-12-22
+7896685200063;18.59;ok;;1;;2026-12-22
+7896855901417;32.29;ok;;1;;2026-12-22
+7891136065208;34.99;ok;;1;;2026-12-22
+7898307571681;14.99;ok;;1;Mudar de lugar: acima da etiqueta está uma garrafa que parece ser o Campari (69,99);2026-12-22
+7896010006308;69.99;ok;;1;;2026-12-23
+7896023080487;22.69;ok;;1;;2026-12-22
+7896002111911;22.69;ok;;1;;2026-12-22
+7896002110211;8.99;ok;;1;;2026-12-22
+7908324100006;10.99;ok;;1;;2026-12-22
+7896607100044;9.99;retirar;preco;1;Retirar a etiqueta de 9,99: a certa (12,49) está embaixo de uma garrafa de vidro. Trazer aquela para a lata;2026-12-22
+5901234123457;6.99;ok;;1;;2026-12-22
+7896336800789;18.39;ok;;1;;2026-12-22
+7896336800758;11.99;ok;;1;As garrafas acima desta etiqueta e da de 750ml (9,99) parecem iguais: conferir o tamanho;2026-12-22
+7896336810832;9.99;ok;;1;As garrafas acima desta etiqueta e da de 880ml (11,99) parecem iguais: conferir o tamanho;2026-12-22
+7898081580039;12.99;ok;;1;Mudar de lugar: acima da etiqueta está uma garrafa plástica grande. A de 600ml parece ser a do lado esquerdo;2026-12-22
+7896094901148;16.99;ok;;1;;2026-12-22
+7896805330304;3.99;ok;;1;;2026-12-22
+7898021631319;2.99;ok;;1;;2026-12-22
+7898021633054;2.99;ok;;1;O pacote acima da etiqueta é de 51g (Churrasco), e a etiqueta diz 55g: passar no caixa;2026-12-22
+7892840824921;10.99;ok;;1;Mudar de lugar: acima da etiqueta está o Keleck. Outros Cheetos tiveram o preço alterado em 10/12 (Mix 11,29 e Onda 11,89): conferir este também;2026-12-22
+7892840823276;4.99;ok;;1;;2026-12-22
+7892840823283;4.99;ok;;1;;2026-12-22
+7892840825065;9.99;ok;;1;;2026-12-22
+7892840823481;5.29;retirar;preco;1;Retirar a etiqueta de 5,29: está embaixo do salgadinho Gula, e a Dinamita já tem outra com o preço certo;2026-12-22
+7892840822378;5.29;retirar;preco;1;Retirar a etiqueta de 5,29: está embaixo de um salgadinho de costelinha com limão, e a Dinamita já tem outra com o preço certo;2026-12-22
+7892840822477;2.99;ok;;1;;2026-12-22
+7898963122005;2.89;ok;;1;;2026-12-22
+7898963122128;2.79;ok;;1;Código do sabor Cebola e Salsa. Churrasco e Pimenta Mexicana também custam 2,79;2026-12-22
+7898994631828;4.69;ok;;1;;2026-12-23
+7892840822026;14.99;ok;;1;Conferir o sabor: os tubos acima da etiqueta parecem ser do Original;2026-12-22
+7892840823030;11.29;ok;;1;;2026-12-22
+7892840823054;12.49;ok;;1;;2026-12-22
+7892840822347;11.89;ok;;1;;2026-12-22
+7892840823047;11.29;ok;;1;;2026-12-22
+7892840824938;11.29;ok;;1;;2026-12-22
+7892840816636;11.89;ok;;1;;2026-12-22
+7908966528404;21.99;ok;;1;;2026-12-22
+7908785461753;21.99;ok;;1;Mudar de lugar: acima da etiqueta está o Collagen Lifter, que também está a 21,99;2026-12-22
+7899026459748;21.99;ok;;1;;2026-12-22
+7891150054462;21.99;ok;;1;Conferir o tamanho: o frasco acima da etiqueta é de 175ml, e a etiqueta diz 200ml;2026-12-22
+7500435125475;20.99;ok;;1;;2026-12-22
+7500435125482;25.99;ok;;1;Há também um frasco de 150ml ao lado do de 175ml: conferir se tem etiqueta própria;2026-12-22
+7891037010048;14.49;ok;;1;;2026-12-23
+7891150095564;22.99;ok;;1;;2026-12-23
+7891150054479;22.99;pedir;ruim;1;Conferir o tamanho: o frasco acima da etiqueta é de 150ml, e a etiqueta diz 200ml;2026-12-22
+7899026420571;24.99;pedir;ruim;1;;2026-12-22
+7896014123902;24.99;ok;;1;;2026-12-22
+7908966527117;25.99;pedir;ruim;1;;2026-12-22
+7896000705921;20.99;ok;;1;O código da etiqueta é da cor 6.7 Chocolate: passar as outras cores no leitor;2026-12-22
+7891350034950;14.99;pedir;preco;1;;2026-12-22
+7893694025311;9.99;ok;;1;;2026-12-22
+7896049528512;8.99;pedir;preco;1;Os potes acima da etiqueta são do Hibisco;2026-12-22
+7500435135061;22.99;ok;;1;;2026-12-22
+7506306241183;22.99;ok;;1;Mudar de lugar: acima da etiqueta estão Rexona roll-on de 50ml (V8 e Powder), que custam 12,29;2026-12-22
+78923454;14.69;pedir;preco;1;O código desta etiqueta é do Rexona masculino V8, mas acima dela estava o Cotton Dry: conferir o produto;2026-12-22
+78924383;12.29;ok;;1;;2026-12-22
+78924468;16.99;ok;;1;Acima da etiqueta estão Romã e Verbena e Violeta e Frésia: conferir se têm o mesmo preço;2026-12-22
+7891350034646;16.99;ok;;1;Acima da etiqueta está uma lata de morango de 200ml, que parece ser do Suave (etiqueta ao lado, também a 16,99);2026-12-22
+7891150070363;16.99;ok;;1;;2026-12-22
+7891350032857;15.99;ok;;1;;2026-12-22
+7791969016029;21.99;pedir;preco;1;Acima da etiqueta estavam latas que parecem ser do Bozzano: conferir o produto;2026-12-22
+7506306244177;19.99;pedir;preco;1;Acima da etiqueta estava uma lata de 152ml que parece ser de outra marca (Axe): conferir o produto;2026-12-22
+7896224410113;3.99;ok;;1;;2026-12-22
+7891010560737;9.49;ok;;1;;2026-12-22
+7898067950092;5.99;ok;;1;;2026-12-22
+7896902201255;6.99;ok;;1;;2026-12-22
+7896902209114;5.99;ok;;1;;2026-12-22
+7896902214897;9.29;pedir;ruim;1;;2026-12-22
+7896902211544;3.99;ok;;1;Mudar de lugar: acima da etiqueta estão as de 20 e 30 volumes, com etiqueta de 3,29;2026-12-22
+7896902210561;3.29;pedir;preco;1;Mudar de lugar: acima da etiqueta está um frasco de 100ml (5,8%) que parece ser a Amônia;2026-12-22
+7896902210608;3.29;pedir;ruim;1;Mudar de lugar: acima da etiqueta estão as de 40 volumes;2026-12-22
+7896902210905;3.69;pedir;preco;1;Mudar de lugar: acima da etiqueta está a água oxigenada 40 volumes;2026-12-22
+7896046704797;8.99;ok;;1;;2026-12-22
+7891350000092;29.99;ok;;1;;2026-12-22
+7899674036919;23.99;pedir;ruim;1;O código está rasgado na etiqueta;2026-12-22
+7702018951185;27.99;pedir;ruim;1;;2026-12-22
+7899674038869;18.99;ok;;1;Mudar de lugar: acima da etiqueta estão os cremes de barbear Bozzano. A espuma Above está mais à esquerda;2026-12-22
+7896020160069;18.99;ok;;1;Mudar de lugar: acima da etiqueta está o Tenys Pé Original (azul). O Canforado (verde) está à direita;2026-12-22
+7897534815513;13.99;ok;;1;;2026-12-22
+7897534850750;15.99;ok;;1;;2026-12-22
+7891150060241;12.99;ok;;1;;2026-12-22
+7891150060227;12.99;pedir;preco;1;;2026-12-22
+7891150037595;18.99;ok;;1;;2026-12-22
+7891150037465;21.99;ok;;1;;2026-12-22
+7891150106352;17.99;ok;;1;;2026-12-22
+7891150106376;20.99;ok;;1;;2026-12-22
+7898628921363;10.99;ok;;1;;2026-12-22
+7891150095601;22.69;ok;;1;;2026-12-22
+7891150095267;25.99;ok;;1;Há outro Clear Men Ice Cool Menthol 200ml no cadastro (7891150007406), com outro preço: passar o frasco no leitor;2026-12-22
+7891024134610;15.99;pedir;preco;2;Há duas etiquetas deste produto, a 15,99 e a 14,99: trocar as duas;2026-12-22
+7891024132371;13.99;pedir;preco;1;;2026-12-22
+7891024134702;7.89;pedir;preco;1;Acima da etiqueta estão caixas de Tripla Ação: conferir se são de 90g (6,29) ou de 180g (16,59);2026-12-22
+7891037744356;9.29;ok;;1;;2026-12-22
+7891024132128;8.99;pedir;preco;1;Mudar de lugar: acima da etiqueta estão um espaço vazio e o Bianco Ultrafresh;2026-12-22
+7897534860605;8.99;ok;;1;Conferir o código: a caixa verde da prateleira parece ter o código 7897534860612, diferente do da etiqueta;2026-12-22
+7897534858565;8.99;ok;;1;;2026-12-22
+7897534858572;8.99;ok;;1;;2026-12-22
+7891024135020;13.69;pedir;ruim;1;Ao lado do Colgate Total há uma caixa vermelha (Dazzling Mint): conferir se tem etiqueta própria;2026-12-22
+7896115700996;8.69;ok;;1;;2026-12-22
+7896902211063;11.99;ok;;1;;2026-12-22
+7896369162397;20.99;ok;;1;;2026-12-22
+7896235354048;20.99;ok;;1;;2026-12-22
+7891800630602;13.99;ok;;1;;2026-12-22
+7896235354079;15.99;pedir;ruim;1;;2026-12-22
+7896235354192;15.99;pedir;ruim;1;Mudar de lugar: acima da etiqueta está um frasco Biocap de 200ml;2026-12-22
+7896806700021;7.39;pedir;ruim;1;;2026-12-22
+7896235353249;9.99;pedir;ruim;1;;2026-12-22
+7898422746759;6.99;ok;;1;Mudar de lugar: o cesto está com sabonetes Palmolive;2026-12-22
+7891150059900;3.99;ok;;1;Mudar de lugar: o cesto está com sabonetes Albany. O Albany Lavanda Delicada 80g custa 4,99;2026-12-22
+7891024110355;5.99;ok;;1;Mudar de lugar: o cesto está com sabonetes Protex e Lux. O Lux 85g custa 3,99;2026-12-22
+7896512909732;6.99;ok;;1;;2026-12-22
+7896005400029;5.29;ok;;1;;2026-12-22
+7622210571755;2.79;ok;;1;;2026-12-22
+7891132082322;1.79;ok;;1;;2026-12-22
+7896071030151;7.99;ok;;1;;2026-12-22
+7896071030144;7.99;ok;;1;;2026-12-22
+7896071030069;7.99;ok;;1;Mudar de lugar: acima da etiqueta está o Cream Cracker. O Água e Sal está acima da etiqueta do Amant. Chocolate;2026-12-22
+7896071030052;7.99;ok;;1;;2026-12-22
+7896071030076;9.99;ok;;1;Mudar de lugar: acima da etiqueta está o Água e Sal, que custa 7,99;2026-12-22
+7896071030090;9.99;ok;;1;Conferir o produto: a embalagem acima da etiqueta mostra um copo de leite, não coco;2026-12-22
+7891962079363;11.39;ok;;1;Mudar de lugar: acima da etiqueta está o Wafer Mabel de chocolate;2026-12-22
+7896071025645;9.99;ok;;1;;2026-12-22
+7898956651611;8.99;ok;;1;Trocada de lugar com a etiqueta da Rosquinha de Coco Mabel: acima desta está um pacote de 600g;2026-12-22
+7896071025638;9.99;ok;;1;Trocada de lugar com a etiqueta da Flamboyant: acima desta está a Rosquinha de Coco Flamboyant;2026-12-22
+7896417294322;6.99;ok;;1;;2026-12-22
+7898956651277;7.69;ok;;1;;2026-12-22
+7898956651284;7.69;ok;;1;;2026-12-22
+7896417294605;2.39;ok;;1;;2026-12-22
+7896071024839;3.99;ok;;1;;2026-12-22
+7896071024822;3.99;ok;;1;;2026-12-22
+7896071024433;3.99;ok;;1;;2026-12-22
+7891079014257;10.99;ok;;1;;2026-12-22
+7896071030335;3.49;ok;;1;Mudar de lugar: acima da etiqueta está um wafer de chocolate com baunilha de 90g;2026-12-22
+7896071030342;3.49;ok;;1;Mudar de lugar: acima da etiqueta está um wafer de chocolate com baunilha de 90g;2026-12-22
+7898922974539;3.49;pedir;preco;1;;2026-12-22
+7898922974560;4.19;pedir;preco;1;;2026-12-22
+7898922974546;3.49;pedir;preco;1;;2026-12-22
+7896085087134;2.89;ok;;1;;2026-12-22
+7896085087127;2.89;ok;;1;;2026-12-22
+7896417294940;3.99;ok;;1;;2026-12-22
+7896417294933;7.79;ok;;1;;2026-12-22
+7896417294346;6.99;ok;;1;;2026-12-22
+7896417294285;6.99;ok;;1;;2026-12-22
+7892840818623;8.99;ok;;1;;2026-12-22
+7896424780054;6.69;ok;;1;;2026-12-22
+7891000089231;6.99;ok;;1;;2026-12-22
+7891000089255;6.99;ok;;1;;2026-12-22
+7891000241356;4.69;pedir;preco;1;;2026-12-22
+7891000247648;4.69;ok;;1;Conferir o produto: o cookie acima da etiqueta parece ser o Duplo Chocolate, não o Classic;2026-12-22
+7622300830151;6.49;ok;;1;;2026-12-22
+7891000259405;2.99;ok;;1;Mudar de lugar: acima da etiqueta está o Passatempo Leite de 150g;2026-12-22
+7898956651468;3.79;ok;;1;;2026-12-22
+7898956651444;3.79;ok;;1;;2026-12-22
+7898956651475;3.79;ok;;1;;2026-12-22
+7896417294858;4.49;ok;;1;;2026-12-22
+7896417294865;4.49;ok;;1;;2026-12-22
+7896417294872;4.49;ok;;1;;2026-12-22
+7898903834746;12.99;ok;;1;;2026-12-22
+7898903833091;15.99;ok;;1;Trocada de lugar com a etiqueta de 200g (8,29): o pacote acima desta é de 200g;2026-12-22
+7898956651147;8.29;ok;;1;Trocada de lugar com a etiqueta de 400g (15,99): o pacote acima desta é de 400g;2026-12-22
+7896110003740;7.69;ok;;1;;2026-12-22
+7896110002248;5.69;retirar;preco;1;Retirar a etiqueta de 5,69 e pôr no lugar dela a certa (5,19), que está embaixo do Sym sem abas;2026-12-22
+7896110005805;31.99;ok;;1;;2026-12-22
+7896110011578;24.99;ok;;1;Mudar de lugar: acima da etiqueta está um pacote de fralda até 6 kg (recém-nascido);2026-12-22
+7896110011592;24.99;ok;;1;Mudar de lugar: acima da etiqueta está um pacote de fralda até 6 kg;2026-12-22
+7891010087722;11.99;pedir;ruim;1;;2026-12-22
+7896110091440;6.29;retirar;preco;1;Retirar a etiqueta de 6,29: acima dela está um papel de folha dupla, e o de folha simples já tem outra com o preço certo;2026-12-22
+7896110000176;9.99;ok;;1;;2026-12-22
+7896110008653;26.19;ok;;1;;2026-12-22
+0602883216792;55.99;ok;;1;;2026-12-22
+0602883216785;26.99;ok;;1;;2026-12-22
+0602883216778;18.99;ok;;1;Mudar de lugar: acima da etiqueta está o pote de 500g, o de 280g está ao lado, à direita;2026-12-22
+7896273400011;17.19;ok;;1;;2026-12-22
+7898903833985;5.99;ok;;1;;2026-12-22
+7898903833978;11.29;ok;;1;;2026-12-22
+7896523100319;3.29;pedir;ruim;1;;2026-12-22
+7891000126905;6.79;ok;;1;;2026-12-22
+7896434920723;3.99;ok;;1;;2026-12-22
+7896051165347;6.99;ok;;1;;2026-12-22
+7898331012655;9.99;pedir;preco;1;;2026-12-22
+7898331013218;12.99;ok;;1;;2026-12-22
+7891000100103;9.69;ok;;1;;2026-12-22
+7896051114024;5.29;ok;;1;Mudar de lugar: acima da etiqueta está o leite condensado Itambé 395g;2026-12-22
+7898080640413;8.99;ok;;1;Conferir a marca: a caixa acima desta etiqueta parece igual à que está na etiqueta do Triângulo (7,79);2026-12-22
+7896434921133;7.79;ok;;1;Conferir a marca: a caixa acima desta etiqueta parece igual à que está na etiqueta do Italac (8,99);2026-12-22
+7898202613011;3.50;ok;;1;Conferir o produto: acima da etiqueta parece estar outro item, da marca Golden Pack;2026-12-22
+7898968878440;2.60;ok;;1;A quantidade está coberta na foto;2026-12-22
+742832318891;2.20;ok;;1;Conferir o produto: o pacote logo acima da etiqueta parece ser de copo de 180ml;2026-12-22
+7898930535135;5.49;ok;;1;Conferir o produto: a caixa acima da etiqueta é da marca G-Útil;2026-12-22
+7896185610744;5.59;ok;;1;;2026-12-22
+7896035921112;13.99;ok;;1;;2026-12-22
+7896035921211;13.99;ok;;1;;2026-12-22
+7896005210697;1.99;ok;;1;;2026-12-22
+7898331012761;12.69;ok;;1;;2026-12-22
+7897309408575;13.29;ok;;1;;2026-12-22
+7898331012563;9.49;ok;;1;;2026-12-22
+7898331012556;9.49;ok;;1;;2026-12-22
+7898409951046;7.29;ok;;1;;2026-12-22
+7622300119621;5.99;ok;;1;;2026-12-22
+7898409950827;5.49;ok;;1;Código coberto em parte por uma mancha: conferir com o da embalagem;2026-12-22
+7898331013232;10.69;ok;;1;Há uma caixa Santa Amália na frente do produto: conferir se a etiqueta está no lugar certo;2026-12-22
+7898903833992;8.49;ok;;1;Há uma caixa Santa Amália acima da etiqueta: conferir se o coco está ali;2026-12-22
+7898232010101;3.99;ok;;1;Há uma caixa Santa Amália acima da etiqueta: conferir se o coco está ali;2026-12-22
+7896007866625;16.99;ok;;1;;2026-12-22
+7896183908218;8.09;ok;;1;;2026-12-22
+7896183901813;4.99;ok;;1;;2026-12-22
+7896602901011;3.29;ok;;1;;2026-12-22
+7896035950013;6.59;ok;;1;;2026-12-22
+7892300026971;6.99;ok;;1;Mudar de lugar: acima da etiqueta está o milho Amafil Premium 500g, que custa 6,59;2026-12-22
+7896183909123;5.99;ok;;1;Mudar de lugar: acima da etiqueta está o milho Amafil Premium 500g, que custa 6,59;2026-12-22
+7896183907242;9.99;ok;;1;;2026-12-22
+7896602900304;11.99;ok;;1;;2026-12-22
+7892300010505;8.99;ok;;1;;2026-12-22
+7894000010014;6.99;ok;;1;Há outra Maizena 200g no cadastro (7891150055070), com outro preço: passar a caixa no leitor;2026-12-22
+7898021428537;6.49;ok;;1;Conferir a marca: acima da etiqueta está o papel-alumínio Royal Pack, não o Alumitto;2026-12-22
+7898021428520;3.99;ok;;1;Conferir a marca: o rolo acima da etiqueta parece ser Royal Pack, não Alumitto;2026-12-22
+7898956651253;6.39;ok;;1;;2026-12-22
+7898922974782;8.99;ok;;1;;2026-12-22
+7891132019731;8.89;pedir;preco;1;;2026-12-22
+7891132008704;7.99;pedir;preco;1;;2026-12-22
+7891132007530;3.49;ok;;1;;2026-12-22
+7891000049891;12.99;ok;;1;;2026-12-22
+7891132012015;7.99;ok;;1;;2026-12-22
+7891132110216;3.19;ok;;1;;2026-12-22
+7891132110230;3.19;ok;;1;;2026-12-22
+7891000251539;4.99;ok;;1;Mudar de lugar: acima da etiqueta está o caldo Knorr. Parece trocada com a etiqueta do Knorr (3,99);2026-12-22
+7891000250174;2.99;ok;;1;;2026-12-22
+7894000000275;3.99;ok;;1;Mudar de lugar: acima da etiqueta parece estar o caldo Maggi. Parece trocada com a etiqueta do Maggi 114g (4,99);2026-12-22
+7891000538500;8.29;ok;;1;;2026-12-22
+7891132009626;7.49;ok;;1;;2026-12-22
+7896035990088;6.99;ok;;1;;2026-12-22
+7896183909536;10.99;ok;;1;;2026-12-22
+7892300030602;7.99;ok;;1;;2026-12-22
+7892300030596;1.99;ok;;1;;2026-12-22
+7892300026742;3.99;ok;;1;;2026-12-22
+7892300026452;2.99;ok;;1;;2026-12-22
+7892300000698;2.99;ok;;1;;2026-12-22
+7896183905941;3.99;ok;;1;Conferir o produto: o pacote acima da etiqueta parece ser farinha biju amarela;2026-12-22
+7892300006690;4.69;ok;;1;Conferir o produto: o pacote acima parece ser farinha biju. Parece trocada com a etiqueta da Samapi Biju (8,99);2026-12-22
+7898119781483;8.99;ok;;1;Mudar de lugar: acima da etiqueta está farinha de milho. Parece trocada com a etiqueta da Farinha de Milho Sinhá (4,69);2026-12-22
+7898119781674;14.99;retirar;preco;1;Retirar a etiqueta de 14,99: está embaixo da farinha de milho 500g, e a Samapi já tem outra com o preço certo;2026-12-22
+7894000050034;13.69;ok;;1;;2026-12-22
+7898903834944;10.59;ok;;1;;2026-12-22
+7898922975147;6.99;ok;;1;;2026-12-22
+7896183910013;8.59;ok;;1;;2026-12-22
+7896009301049;9.99;ok;;1;;2026-12-22
+7896009301063;9.99;ok;;1;;2026-12-22
+7896009301117;12.99;ok;;1;;2026-12-22
+7896009301094;16.99;ok;;1;;2026-12-22
+7896009301131;12.99;retirar;preco;1;Retirar a etiqueta de 12,99: acima dela está o atum Ralado ao Natural, e o Ralado em Óleo já tem outra com o preço certo;2026-12-22
+7896009301155;16.99;ok;;1;;2026-12-22
+7896037514718;13.99;ok;;1;;2026-12-22
+7899567245220;6.99;ok;;1;;2026-12-22
+7896007800001;21.99;ok;;1;;2026-12-22
+7896007811403;5.29;ok;;1;O espaço acima da etiqueta está vazio: repor o produto ou retirar a etiqueta;2026-12-22
+7896007811007;6.69;ok;;1;;2026-12-22
+7896007810017;12.99;ok;;1;Mudar de lugar: acima da etiqueta está um molho de pimenta 145ml. O Shoyu Premium está à esquerda, ao lado do Tradicional 150ml;2026-12-22
+7896183904234;9.69;ok;;1;;2026-12-22
+7896183901844;9.69;ok;;1;;2026-12-22
+7898922974072;7.69;ok;;1;;2026-12-22
+7898956651154;8.39;ok;;1;;2026-12-22
+7896183908300;5.49;ok;;1;;2026-12-22
+7896183905187;5.49;ok;;1;;2026-12-22
+7898956651161;4.69;ok;;1;;2026-12-22
+7898922974089;4.99;ok;;1;;2026-12-22
+7896110083353;4.99;ok;;1;A embalagem na prateleira diz 32x30cm: conferir se o código é o mesmo;2026-12-22
+7896110083254;3.59;ok;;1;A embalagem na prateleira diz 23x22cm: conferir se o código é o mesmo;2026-12-22
+7896110012148;8.99;pedir;preco;1;;2026-12-22
+7898556010047;7.99;ok;;1;;2026-12-22
+7898956651383;8.49;ok;;1;;2026-12-22
+7898956651376;7.99;ok;;1;;2026-12-22
+7898956651406;8.49;ok;;1;;2026-12-22
+7896183909567;8.49;ok;;1;;2026-12-22
+7896183911560;26.99;ok;;1;;2026-12-22
+7898903834289;29.99;ok;;1;;2026-12-22
+7896183902131;15.99;ok;;1;;2026-12-22
+7896183902056;24.99;ok;;1;;2026-12-22
+7896183901950;13.99;ok;;1;;2026-12-22
+7898903834265;7.99;ok;;1;;2026-12-22
+7898903834999;13.49;ok;;1;;2026-12-22
+7898922975376;36.68;ok;;1;;2026-12-22
+7898016923832;46.99;ok;;1;;2026-12-22
+7898903834975;19.49;ok;;1;;2026-12-22
+7896105900078;21.29;ok;;1;;2026-12-22
+7898903834319;27.99;ok;;1;;2026-12-22
+7896105900221;8.99;ok;;1;Mudar de lugar: acima da etiqueta está o Palmito Flamboyant 180g;2026-12-22
+7898174853354;6.99;ok;;1;;2026-12-22
+7898909755915;7.19;ok;;1;O espaço acima da etiqueta está vazio: repor o produto ou retirar a etiqueta;2026-12-22
+7898598211563;4.49;ok;;1;;2026-12-22
+7897517209544;4.69;ok;;1;;2026-12-22
+7898598216926;3.29;ok;;1;;2026-12-22
+7896048255013;13.99;ok;;1;;2026-12-22
+7896048200105;13.99;ok;;1;;2026-12-22
+7896048200051;4.49;ok;;1;;2026-12-22
+7898286190316;4.69;ok;;1;Mudar de lugar: acima da etiqueta está o Tempero Ajinomoto Com Pimenta. O molho Gota está na prateleira de baixo, ao lado do Flamboyant;2026-12-23
+7891132019045;7.29;pedir;preco;1;;2026-12-23
+7898945500128;7.99;ok;;1;;2026-12-23
+7896007811304;5.99;ok;;1;;2026-12-23
+7896007811298;5.99;ok;;1;;2026-12-23
+7898903833039;3.99;ok;;1;;2026-12-23
+7898956651338;6.29;ok;;1;;2026-12-23
+7898246110118;10.99;ok;;1;Mudar de lugar: acima da etiqueta está o Alho com Pimenta. O Tradicional parece ser o de rótulo azul, à esquerda;2026-12-23
+7896007832477;10.29;ok;;1;Trocar de lugar com a etiqueta da Malagueta (13,49): acima desta estão a Malagueta e o molho de pimenta verde;2026-12-23
+7896007885343;13.49;ok;;1;Trocar de lugar com a etiqueta da Pimenta de Cheiro (10,29), que fica na ponta direita;2026-12-23
+7892904651753;20.99;ok;;1;;2026-12-23
+7898201269158;20.99;pedir;preco;1;;2026-12-23
+7899940900746;12.99;ok;;1;;2026-12-23
+7899940900845;17.99;ok;;1;Mudar de lugar: acima da etiqueta está um sachê. O pote de 500g está à direita, em cima da etiqueta do Chimichurri (21,99);2026-12-23
+7899940900876;21.99;ok;;1;Mudar de lugar: acima da etiqueta está um pote de 500g, que parece ser o Original (17,99);2026-12-23
+7898119782305;8.99;ok;;1;Conferir o sabor: o pacote roxo acima da etiqueta parece ser a Farofa de Alho;2026-12-23
+7896183907693;4.99;ok;;1;;2026-12-23
+7896183910358;6.69;ok;;1;;2026-12-23
+7899940901064;21.99;ok;;1;;2026-12-23
+7898994143512;19.99;ok;;1;;2026-12-23
+7896183902261;6.29;ok;;1;;2026-12-23
+7896244138851;3.99;ok;;1;;2026-12-23
+7891132080038;12.69;ok;;1;;2026-12-23
+7891515474126;2.99;ok;;1;;2026-12-23
+7893000632073;24.99;ok;;1;;2026-12-23
+7899966728225;19.99;ok;;1;;2026-12-23
+7891515485528;10.99;ok;;1;;2026-12-23
+7891515544041;28.99;ok;;1;;2026-12-23
+806;9.99;ok;;1;;2026-12-23
+7894904255030;37.90;ok;;1;;2026-12-23
+7894904068913;16.90;ok;;1;;2026-12-23
+7894904255436;21.90;ok;;1;;2026-12-23
+7894904985500;19.90;ok;;1;;2026-12-23
+7891515547974;29.99;ok;;1;;2026-12-23
+7891515554224;1.99;ok;;1;;2026-12-23
+717;16.99;ok;;1;;2026-12-23
+7894904769889;16.99;ok;;1;;2026-12-23
+7893000488953;24.90;pedir;preco;1;;2026-12-23
+7891515496357;16.29;pedir;preco;1;;2026-12-23
+7893590869880;23.90;ok;;1;;2026-12-23
+7898303700023;36.99;pedir;preco;1;;2026-12-23
+7899947800636;7.99;pedir;preco;1;Há outra etiqueta atrás desta: ver se é antiga e retirar;2026-12-23
+7891022640007;3.49;ok;;1;;2026-12-23
+7891022242003;35.99;ok;;1;;2026-12-23
+7896098900253;3.59;ok;;1;;2026-12-23
+7896247200029;3.99;ok;;1;Etiqueta fora do lugar: está embaixo do sabão em pó Brilhante. A outra etiqueta deste produto também marca 3,99;2026-12-23
+7891040150021;3.99;ok;;1;;2026-12-23
+7896314797865;1.69;ok;;1;Mudar de lugar: o espaço acima da etiqueta está vazio. A Starlux parece ser a esponja amarela à direita, em cima da etiqueta da Limppano (8,99);2026-12-23
+7896021623914;8.99;ok;;1;Conferir a marca: a esponja acima da etiqueta parece ser a Starlux, que tem etiqueta de 1,69;2026-12-23
+7897323600474;3.49;ok;;1;Há outra etiqueta atrás desta: ver se é antiga e retirar;2026-12-23
+7891150086456;17.99;ok;;1;A etiqueta diz sachê (SC), mas o produto em cima parece ser caixa: passar no leitor;2026-12-23
+7896098909751;16.39;ok;;1;Há uma caixa de 400g em cima desta etiqueta: ver se está fora do lugar;2026-12-23
+7896098909744;16.99;pedir;preco;1;;2026-12-23
+7896098909775;21.89;ok;;1;;2026-12-23
+7896098909720;10.99;ok;;1;;2026-12-23
+7898994438830;11.99;ok;;1;;2026-12-23
+7898968878457;7.99;ok;;1;;2026-12-23
+7891150108622;19.99;pedir;ruim;1;;2026-12-23
+7891150065284;15.29;ok;;1;;2026-12-23
+7897323601815;12.99;ok;;1;;2026-12-23
+7891150064928;21.99;ok;;1;Etiqueta fora do lugar ou produto em falta: acima dela estão um pote Sol 500g e um lava-roupas azul, que parece ser o Estrela;2026-12-23
+7897323600450;12.29;ok;;1;;2026-12-23
+7897534874138;26.99;pedir;ruim;1;;2026-12-23
+7897323600351;10.69;ok;;1;;2026-12-23
+7897323601037;1.99;retirar;preco;1;Retirar a etiqueta de 1,99: está embaixo de um sabão azul, que parece ser o Estrelado. A de 2,29 está certa;2026-12-23
+7897323601051;3.99;ok;;1;Etiqueta fora do lugar: acima dela está outro sabão, que parece ser Ypê. O Estrela Coco está em cima das etiquetas do Ypê Coco (4,79) e da escova Condor (4,99);2026-12-23
+7896098905999;4.79;ok;;1;Etiqueta fora do lugar: acima dela está o sabão Estrela Coco. O Ypê Coco está em cima das etiquetas dos prendedores;2026-12-23
+7891055111604;4.99;pedir;ruim;1;Etiqueta manchada e fora do lugar: acima dela está o sabão Estrela Coco;2026-12-23
+7898698350100;4.99;ok;;1;Etiqueta fora do lugar: acima dela está o sabão Ypê Coco 160g;2026-12-23
+7898722500037;3.49;ok;;1;Etiqueta fora do lugar: acima dela está o sabão Ypê Coco 160g;2026-12-23
+7897323600948;14.99;ok;;1;;2026-12-23
+7897323600955;9.99;ok;;1;A etiqueta diz 800g, mas a embalagem parece ser de 900g: conferir o cadastro;2026-12-23
+7897534874015;12.99;ok;;1;;2026-12-23
+7896098905906;16.29;pedir;ruim;1;Retirar a etiqueta de 17,99: está embaixo do sabão Estrelado 900g. A de 16,29 está certa;2026-12-23
+7897323601006;;pedir;sem;1;O pacote está em cima da etiqueta do sabão Ypê 800g;2026-12-23
+7898909299006;11.49;sem;;1;Pró Sabor Pão de Forma Integral 400g;2026-12-22
+7898040082512;19.99;sem;;1;Filé Coxa/Sobrecoxa c/ Pele Cong. Sup Fgo kg;2026-12-23
+7899667282309;17.99;sem;;1;Pão de Queijo Cong. Vodelaide 800g;2026-12-23
